@@ -1,0 +1,86 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+}
+
+
+@font-face {
+  font-family: 'Oktaneue Neue';
+  src: url('/fonts/OktaNeue-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Oktaneue Neue';
+  src: url('/fonts/OktaNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Oktaneue Neue Bold';
+  src: url('/fonts/OktaNeue-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Oktaneue Neue', sans-serif;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.home-button {
+  position: absolute;
+  top: .7rem;
+  left: .7rem;
+}
+
+.home-icon {
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  stroke: currentColor;
+  transition: color 0.2s;
+}
+
+.home-icon:hover {
+  color: #007bff;
+}
+
+
+.read-the-docs {
+  color: #888;
+}
